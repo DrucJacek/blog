@@ -1,6 +1,6 @@
-# Blog
+# Portfolio
 
-A blog platform built with Django and Django REST Framework.
+A portfolio platform built with Django and Django REST Framework.
 The backend exposes a REST API consumed by the frontend.
 
 ## Tech stack
