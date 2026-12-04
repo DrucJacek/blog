@@ -1,0 +1,310 @@
+---
+type Milestone = {
+  period: string;
+  stage: string;
+  title: string;
+  subtitle: string;
+  tags: string[];
+  details: string[];
+  highlight?: boolean;
+};
+
+const pillars = [
+  {
+    title: "Rozwój aplikacji i REST API",
+    text: "Tworzenie i rozbudowa wydajnego zaplecza aplikacji webowych w Pythonie (Django, DRF) oraz pracy z relacyjnymi bazami danych PostgreSQL.",
+  },
+  {
+    title: "Jakość i architektura kodu",
+    text: "Dobre praktyki inżynieryjne, wzorce projektowe, testy automatyczne, czytelna struktura aplikacji i rygorystyczna walidacja danych.",
+  },
+  {
+    title: "Integracje, chmura i AI",
+    text: "Praktyczna obsługa Google Cloud Platform (GCP), Docker oraz integracja i debugowanie API modeli językowych (Vertex AI, Gemini).",
+  },
+];
+
+const milestones: Milestone[] = [
+  {
+    period: "2020 – 2025",
+    stage: "Start",
+    title: "Technikum Programistyczne InfoTech",
+    subtitle: "Technik Programista (INF-03, INF-04) · Białystok",
+    tags: ["Python", "SQL", "Algorytmy", "Web"],
+    details: [
+      "Pierwsze linie kodu, podstawy inżynierii oprogramowania oraz relacyjnych baz danych.",
+      "Zdobyte kwalifikacje zawodowe INF-03 i INF-04 z tworzenia aplikacji webowych i obiektowych.",
+    ],
+  },
+  {
+    period: "02/2022",
+    stage: "Staż",
+    title: "T-Matic Grupa Computer Plus",
+    subtitle: "Programista WordPress (Staż) · Białystok",
+    tags: ["WordPress", "CMS", "Zespół"],
+    details: [
+      "Pierwsze doświadczenie w środowisku komercyjnym i codzienna współpraca z zespołem IT.",
+      "Konfiguracja, modyfikacja oraz uruchamianie stron opartych na systemie CMS WordPress.",
+    ],
+  },
+  {
+    period: "2022",
+    stage: "Certyfikat",
+    title: "Python Institute — PCEP™",
+    subtitle: "Certified Entry-Level Python Programmer",
+    tags: ["Python", "PCEP™"],
+    details: [
+      "Formalne potwierdzenie solidnych podstaw języka Python i świadome wejście w specjalizację backendową.",
+    ],
+  },
+  {
+    period: "2024",
+    stage: "Wyróżnienie",
+    title: "Finalista „Naukolatek – Nastoletni Naukowiec”",
+    subtitle: "Projekt AI wspierający osoby niedowidzące",
+    tags: ["AI", "Python", "Rozpoznawanie emocji"],
+    details: [
+      "Projekt z zakresu rozpoznawania emocji zaprojektowany z myślą o wsparciu osób niedowidzących.",
+      "Praktyczne przełożenie możliwości AI na konkretny problem społeczny.",
+    ],
+  },
+  {
+    period: "01/2024 – 08/2025",
+    stage: "Komercja",
+    title: "BlueRider.Software",
+    subtitle: "Programista Back-end · Białystok",
+    tags: ["Django", "DRF", "PostgreSQL", "Docker", "GCP", "JIRA"],
+    details: [
+      "Rozwój, utrzymanie i rozwiązywanie błędów (bug fixing) w istniejących aplikacjach backendowych w Django REST Framework.",
+      "Weryfikacja i testowanie poprawności działania kodu w środowisku Google Cloud Platform (GCP).",
+      "Utrzymanie baz PostgreSQL, praca w kontenerach Docker, zarządzanie kodem (Git) oraz zgłoszeniami (JIRA).",
+    ],
+  },
+  {
+    period: "09/2024 – 10/2025",
+    stage: "Backend & API",
+    title: "SpheriCode",
+    subtitle: "Programista Back-end · Białystok",
+    tags: ["Python", "DRF", "REST API", "Vertex AI", "Gemini"],
+    details: [
+      "Projektowanie i tworzenie wydajnych interfejsów API w architekturze REST przy użyciu Django REST Framework.",
+      "Aktywny udział w analizie wymagań biznesowych i technicznych dla tworzonych systemów.",
+      "Integracja zewnętrznych usług, w tym komunikacja oraz debugowanie API modeli językowych (Vertex AI, Gemini).",
+    ],
+  },
+  {
+    period: "10/2025 – Obecnie",
+    stage: "Teraz",
+    title: "Politechnika Białostocka & Własne projekty",
+    subtitle: "Studia inżynierskie — Informatyka · Białystok",
+    tags: ["Architektura", "Django", "PostgreSQL", "Docker", "Astro"],
+    details: [
+      "Aktywny status studenta informatyki i konsekwentny rozwój w kierunku nowoczesnej, skalowalnej architektury backendowej.",
+      "Budowa własnych aplikacji webowych oraz eksperymenty z Django, Dockerem i narzędziami AI.",
+    ],
+    highlight: true,
+  },
+];
+---
+
+<section id="o-mnie" class="rule px-6 py-20 sm:px-10 lg:px-14 lg:py-28">
+  <div class="mx-auto max-w-6xl">
+    <p class="text-[10px] font-light uppercase tracking-[0.38em] text-white/40">
+      Profil · 2 lata doświadczenia komercyjnego
+    </p>
+    <h2 class="mt-4 text-xl font-extralight uppercase tracking-[0.24em] text-white sm:text-2xl">
+      O mnie
+    </h2>
+
+    <div class="mt-12 flex flex-col gap-10 md:flex-row md:items-start md:gap-14">
+      <img
+        src="/JA.png"
+        alt="Jacek Druć"
+        class="w-40 shrink-0 border border-white/10 object-cover sm:w-48"
+      />
+
+      <div class="max-w-[66ch] space-y-5 text-base font-light leading-relaxed text-white/65">
+        <p>
+          Posiadam dwuletnie komercyjne doświadczenie w tworzeniu aplikacji backendowych. Moim głównym obszarem specjalizacji jest język <span class="text-white/90">Python</span> oraz frameworki <span class="text-white/90">Django</span> i <span class="text-white/90">Django REST Framework (DRF)</span>.
+        </p>
+        <p class="text-white/55">
+          Obecnie posiadam aktywny status studenta informatyki. W pracy cenię sobie pragmatyczne podejście do rozwiązywania problemów biznesowych i stabilność dostarczanych rozwiązań.
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-14 grid gap-6 border-t border-white/12 pt-10 md:grid-cols-3">
+      {
+        pillars.map((pillar, index) => (
+          <div class="space-y-3">
+            <p class="text-[10px] font-light uppercase tracking-[0.28em] text-white/35">
+              0{index + 1}
+            </p>
+            <h3 class="text-xs font-normal uppercase tracking-[0.2em] text-white/90">
+              {pillar.title}
+            </h3>
+            <p class="text-sm font-light leading-relaxed text-white/50">
+              {pillar.text}
+            </p>
+          </div>
+        ))
+      }
+    </div>
+
+    <div class="mt-20 border-t border-white/12 pt-14">
+      <div class="flex flex-wrap items-baseline justify-between gap-4">
+        <div>
+          <p class="text-[10px] font-light uppercase tracking-[0.34em] text-white/40">
+            Ścieżka rozwoju · 2020 — Obecnie
+          </p>
+          <h3 class="mt-3 text-lg font-extralight uppercase tracking-[0.2em] text-white sm:text-xl">
+            Drzewko doświadczenia
+          </h3>
+        </div>
+        <p class="text-[10px] font-light uppercase tracking-[0.24em] text-white/35">
+          Najedź lub kliknij etap, aby rozwinąć
+        </p>
+      </div>
+
+      <div class="relative mt-14">
+        <div
+          aria-hidden="true"
+          class="pointer-events-none absolute top-0 bottom-0 left-3 w-px bg-gradient-to-b from-white/5 via-white/25 to-white/10 md:left-1/2 md:-translate-x-1/2"
+        ></div>
+
+        <ol class="space-y-8 md:space-y-10">
+          {
+            milestones.map((item, index) => {
+              const isLeft = index % 2 === 0;
+              return (
+                <li class="tree-item relative md:grid md:grid-cols-2 md:items-start">
+                  <span
+                    aria-hidden="true"
+                    class:list={[
+                      "tree-dot pointer-events-none absolute top-7 left-3 z-10 h-2.5 w-2.5 rounded-full border bg-black md:left-1/2",
+                      item.highlight ? "border-white bg-white/80" : "border-white/45",
+                    ]}
+                  ></span>
+
+                  <span
+                    aria-hidden="true"
+                    class="tree-branch pointer-events-none absolute top-7 left-3 h-px w-6 bg-white/15 md:hidden"
+                  ></span>
+
+                  <div
+                    class:list={[
+                      "relative pl-9 md:pl-0",
+                      isLeft ? "md:col-start-1 md:pr-10" : "md:col-start-2 md:pl-10",
+                    ]}
+                  >
+                    <span
+                      aria-hidden="true"
+                      class:list={[
+                        "tree-branch pointer-events-none absolute top-7 hidden h-px w-10 bg-white/15 md:block",
+                        isLeft ? "right-0" : "left-0",
+                      ]}
+                    ></span>
+
+                    <div
+                      class:list={[
+                        "tree-card cursor-pointer border bg-black p-5 sm:p-6",
+                        item.highlight ? "border-white/30" : "border-white/12",
+                      ]}
+                      role="button"
+                      tabindex="0"
+                      aria-expanded="false"
+                      data-open="false"
+                    >
+                      <div class="flex items-start justify-between gap-4">
+                        <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                          <span class="text-[10px] font-light uppercase tracking-[0.26em] text-white/45">
+                            {item.period}
+                          </span>
+                          <span class="border border-white/15 px-2 py-0.5 text-[9px] font-light uppercase tracking-[0.22em] text-white/60">
+                            {item.stage}
+                          </span>
+                        </div>
+                        <span
+                          aria-hidden="true"
+                          class="tree-plus text-sm leading-none font-extralight text-white/40 select-none"
+                        >
+                          +
+                        </span>
+                      </div>
+
+                      <h4 class="mt-3 text-base font-light tracking-[0.08em] text-white sm:text-lg">
+                        {item.title}
+                      </h4>
+                      <p class="mt-1 text-xs font-light tracking-[0.06em] text-white/50">
+                        {item.subtitle}
+                      </p>
+
+                      <div class="mt-4 flex flex-wrap gap-x-3 gap-y-1.5 text-[10px] font-light uppercase tracking-[0.2em] text-white/35">
+                        {item.tags.map((tag) => (
+                          <span>{tag}</span>
+                        ))}
+                      </div>
+
+                      <div class="tree-details">
+                        <div>
+                          <ul class="mt-5 space-y-2.5 border-t border-white/12 pt-4 text-sm font-light leading-relaxed text-white/70">
+                            {item.details.map((line) => (
+                              <li class="flex gap-2.5">
+                                <span aria-hidden="true" class="mt-2 h-1 w-1 shrink-0 rounded-full bg-white/50"></span>
+                                <span>{line}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+              );
+            })
+          }
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  const cards = document.querySelectorAll<HTMLElement>(".tree-card");
+
+  function toggleCard(card: HTMLElement) {
+    const isOpen = card.dataset.open === "true";
+    const nextState = !isOpen;
+    card.dataset.open = String(nextState);
+    card.setAttribute("aria-expanded", String(nextState));
+  }
+
+  cards.forEach((card) => {
+    card.addEventListener("click", () => toggleCard(card));
+    card.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        toggleCard(card);
+      }
+    });
+  });
+
+  const items = document.querySelectorAll<HTMLElement>(".tree-item");
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        }
+      },
+      { threshold: 0.15, rootMargin: "0px 0px -40px 0px" }
+    );
+
+    items.forEach((item) => observer.observe(item));
+  } else {
+    items.forEach((item) => item.classList.add("is-visible"));
+  }
+</script>

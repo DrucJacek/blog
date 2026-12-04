@@ -1,0 +1,66 @@
+---
+import Base from "../layouts/Base.astro";
+import Nav from "../components/Nav.astro";
+import Hero from "../components/Hero.astro";
+import ExperienceTree from "../components/ExperienceTree.astro";
+import Footer from "../components/Footer.astro";
+
+const nextSteps = [
+  {
+    title: "Lepszy backend, nie tylko działający",
+    description:
+      "Chcę pisać kod, do którego sam nie będę bał się wrócić za pół roku. Skupiam się na testach, sensownej strukturze w Django/DRF i na tym, jak zachowuje się PostgreSQL, kiedy danych przestaje być mało.",
+  },
+  {
+    title: "AI w praktyce, bez marketingu",
+    description:
+      "Pracowałem już z Gemini i Vertex AI i wiem, że samo wywołanie API to dopiero początek. Szlifuję integracje, obsługę błędów i konkretne narzędzia, które faktycznie oszczędzają czas, zamiast być kolejnym demem.",
+  },
+  {
+    title: "Własne projekty od zera",
+    description:
+      "Najwięcej uczę się wtedy, kiedy coś sam wypuszczę i ktoś z tego skorzysta. Chcę zrobić parę mniejszych, przydatnych aplikacji i sprawdzić, co naprawdę ma sens poza moim laptopem.",
+  },
+  {
+    title: "Nowe wyzwania w zespole",
+    description:
+      "Równolegle ze studiami szukam miejsca, w którym będę mógł pracować nad większym systemem i uczyć się od bardziej doświadczonych ludzi. Jeśli budujesz coś ciekawego w Pythonie, odezwij się niżej.",
+  },
+];
+---
+<Base title="Jacek Druć" description="Backend developer w Pythonie (Django, DRF), PostgreSQL, Docker i integracje AI.">
+  <Nav />
+  <Hero kicker="Jacek Druć" headline="CODE BETTER THAN EVER." />
+
+  <main>
+    <ExperienceTree />
+
+    <section id="co-dalej" class="rule px-6 py-24 sm:px-10 lg:px-14 lg:py-32">
+      <div class="mx-auto max-w-6xl">
+        <h2 class="text-xl font-extralight uppercase tracking-[0.24em] text-white sm:text-2xl">
+          Co dalej?
+        </h2>
+        <p class="mt-6 max-w-[60ch] text-base font-light leading-relaxed text-white/60">
+          Łączę teraz studia na Politechnice z rozwojem jako backendowiec. Kilka rzeczy, na których chcę się skupić w najbliższym czasie:
+        </p>
+
+        <div class="mt-14 grid gap-x-12 gap-y-10 sm:grid-cols-2">
+          {
+            nextSteps.map((step) => (
+              <article class="border-t border-white/12 pt-6 transition-colors duration-300 hover:border-white/35">
+                <h3 class="text-base font-light tracking-[0.06em] text-white/95">
+                  {step.title}
+                </h3>
+                <p class="mt-3 text-sm font-light leading-relaxed text-white/55">
+                  {step.description}
+                </p>
+              </article>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Base>

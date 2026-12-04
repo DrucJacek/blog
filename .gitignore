@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+db.sqlite3
+.DS_Store
+# Virtual environments
+.venv
+.vscode/
+.env
+media/
+
+.wrangler/
+.pytest_cache/
+backup_*.json

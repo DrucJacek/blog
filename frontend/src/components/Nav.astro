@@ -1,0 +1,124 @@
+---
+const links = [
+  { label: "Start", href: "/" },
+  { label: "O mnie", href: "/#o-mnie" },
+  { label: "Co dalej", href: "/#co-dalej" },
+  { label: "Kontakt", href: "/#kontakt" },
+];
+---
+
+<header class="absolute inset-x-0 top-0 z-50">
+  <nav class="flex items-center justify-between px-6 py-6 sm:px-10 lg:px-14">
+    <a href="/" class="font-script text-3xl leading-none text-white sm:text-4xl">Code Better Than Ever</a>
+
+    <ul class="hidden items-center gap-10 lg:flex xl:gap-14">
+      {
+        links.map((link) => (
+          <li>
+            <a
+              href={link.href}
+              class="text-[11px] font-light uppercase tracking-[0.26em] text-white/65 transition-colors duration-300 hover:text-white"
+            >
+              {link.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <button
+      id="menu-open"
+      type="button"
+      aria-controls="menu-panel"
+      aria-expanded="false"
+      class="text-[11px] font-light uppercase tracking-[0.26em] text-white/75 transition-colors duration-300 hover:text-white lg:hidden"
+    >
+      Menu
+    </button>
+  </nav>
+</header>
+
+<div
+  id="menu-panel"
+  hidden
+  class="fixed inset-0 z-[60] flex flex-col bg-black px-6 py-6 sm:px-10"
+>
+  <div class="flex items-center justify-between">
+    <span class="font-script text-3xl leading-none text-white">Jacek Druć</span>
+    <button
+      id="menu-close"
+      type="button"
+      class="text-[11px] font-light uppercase tracking-[0.26em] text-white/75 transition-colors duration-300 hover:text-white"
+    >
+      Zamknij
+    </button>
+  </div>
+
+  <ul class="mt-auto mb-auto flex flex-col gap-8">
+    {
+      links.map((link) => (
+        <li>
+          <a
+            href={link.href}
+            class="text-base font-light uppercase tracking-[0.3em] text-white/80 transition-colors duration-300 hover:text-white"
+          >
+            {link.label}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</div>
+
+<script>
+  const openButton = document.getElementById("menu-open");
+  const closeButton = document.getElementById("menu-close");
+  const panel = document.getElementById("menu-panel");
+
+  function setOpen(state: boolean) {
+    if (!panel || !openButton) return;
+    panel.hidden = !state;
+    openButton.setAttribute("aria-expanded", String(state));
+    document.documentElement.style.overflow = state ? "hidden" : "";
+    if (state) {
+      panel.querySelector<HTMLAnchorElement>("a")?.focus();
+    } else {
+      openButton.focus();
+    }
+  }
+
+  openButton?.addEventListener("click", () => setOpen(true));
+  closeButton?.addEventListener("click", () => setOpen(false));
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && panel && !panel.hidden) setOpen(false);
+  });
+
+  
+  document.querySelectorAll('a[href*="#"]').forEach((link) => {
+    link.addEventListener("click", (e) => {
+      const anchor = e.currentTarget as HTMLAnchorElement;
+      const href = anchor.getAttribute("href");
+      
+      if (!href) return;
+      
+      const hashIndex = href.indexOf('#');
+      const targetId = href.substring(hashIndex + 1);
+      const targetElement = document.getElementById(targetId);
+
+      if (targetElement) {
+        e.preventDefault(); // Zatrzymuje dopisywanie #kontakt do paska URL
+        targetElement.scrollIntoView({ behavior: "smooth" }); // Płynny zjazd
+        
+        if (panel && !panel.hidden) {
+          setOpen(false);
+        }
+      }
+    });
+  });
+
+  window.addEventListener("load", () => {
+    if (window.location.hash) {
+      history.replaceState(null, "", window.location.pathname);
+    }
+  });
+</script>

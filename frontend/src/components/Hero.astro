@@ -1,0 +1,35 @@
+---
+type Props = {
+  kicker: string;
+  headline: string;
+};
+
+const { kicker, headline } = Astro.props;
+---
+
+<section class="hero-frame relative flex min-h-[68vh] flex-col justify-center pt-24 pb-16 sm:min-h-[72vh]">
+  <div class="px-6 text-center sm:px-10">
+    <p class="text-[10px] font-light uppercase tracking-[0.38em] text-white/70 sm:text-[11px] sm:tracking-[0.45em]">
+      {kicker}
+    </p>
+    <h1
+      class="mt-5 text-[1.6rem] font-extralight uppercase leading-[1.15] tracking-[0.16em] text-white sm:mt-6 sm:text-4xl sm:tracking-[0.2em] lg:text-6xl"
+    >
+      {headline}
+    </h1>
+    <p class="mx-auto mt-5 max-w-[46ch] text-xs font-light tracking-[0.18em] text-white/45 sm:text-sm">
+      Python · Django / DRF · PostgreSQL · Docker · GCP & AI
+    </p>
+  </div>
+
+  <a
+    href="/#o-mnie"
+    aria-label="Przewin do sekcji O mnie"
+    class="group absolute bottom-6 left-1/2 flex -translate-x-1/2 flex-col items-center gap-2 text-white/45 transition-colors duration-300 hover:text-white"
+  >
+    <span class="text-[9px] font-light uppercase tracking-[0.34em]">Przewiń</span>
+    <span class="relative block h-8 w-px overflow-hidden bg-white/15">
+      <span class="scroll-cue-line absolute inset-0 bg-white/80"></span>
+    </span>
+  </a>
+</section>

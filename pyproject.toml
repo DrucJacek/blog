@@ -1,0 +1,23 @@
+[project]
+name = "c0d3r"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "django>=6.0.3",
+    "django-cors-headers>=4.9.0",
+    "django-extensions>=4.1",
+    "djangorestframework>=3.16.1",
+    "djangorestframework-simplejwt>=5.5.1",
+    "pillow>=12.3.0",
+    "psycopg[binary]>=3.3.3",
+    "pytest>=9.2.0",
+    "pytest-django>=4.14.0",
+    "python-dotenv>=1.2.2",
+]
+
+[dependency-groups]
+dev = [
+    "factory-boy>=3.3.3",
+]
